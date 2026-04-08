@@ -1,5 +1,3 @@
-WaCS-52KX Control Board Upgrade
-
 This project documents the redesign and validation of a control board
 used in a 13.8 V / 50 A linear bench power supply.
 
